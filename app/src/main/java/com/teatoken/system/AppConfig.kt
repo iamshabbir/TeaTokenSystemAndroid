@@ -6,7 +6,8 @@ package com.teatoken.system
  */
 object AppConfig {
     /** The page loaded in the WebView screen. */
-    const val WEB_URL = "https://www.google.com"
+   // const val WEB_URL = "https://www.google.com"
+    const val WEB_URL = "https://tea-token-system-lake.vercel.app"
 
     /** How long the splash screen stays visible, in milliseconds. */
     const val SPLASH_DURATION_MS = 2000L
